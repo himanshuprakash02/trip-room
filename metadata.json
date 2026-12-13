@@ -1,0 +1,6 @@
+{
+  "name": "Trip Room",
+  "description": "Coordinate group adventure trips across India, align 52-week squad availability, clear doubts, merge verified crews safely, and lock dates on Bucketlistt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
